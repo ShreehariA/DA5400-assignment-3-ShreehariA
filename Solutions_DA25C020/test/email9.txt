@@ -1,0 +1,22 @@
+Subject: URGENT: Your account has been compromised!
+
+SECURITY ALERT!
+
+We detected suspicious activity on your account!
+
+Your account will be SUSPENDED unless you verify your identity immediately!
+
+Click here to verify your account NOW:
+http://phishing-site.fake/verify
+
+You must act within 24 hours or your account will be permanently deleted!
+
+Enter your:
+- Username
+- Password
+- Credit card information
+- Social security number
+
+This is an automated security message. Do not reply to this email.
+
+URGENT ACTION REQUIRED!

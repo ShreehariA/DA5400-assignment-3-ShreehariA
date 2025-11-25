@@ -1,0 +1,20 @@
+Subject: Assignment submission deadline reminder
+
+Dear Students,
+
+This is a reminder that the deadline for Assignment 3 submission is November 26, 2025, at 11:59:59 PM.
+
+Please ensure that your submission includes:
+- Details.txt with your name and roll number
+- Report.pdf with detailed explanations
+- All source code files
+- A zip file named Solutions_rollnumber.zip
+
+Late submissions will not be accepted and will receive 0 points.
+
+If you have any questions, please reach out during office hours or via email.
+
+Good luck with your submissions!
+
+Best regards,
+Course Instructor

@@ -1,0 +1,20 @@
+Subject: Your order confirmation #12345
+
+Dear Customer,
+
+Thank you for your recent purchase from our online store.
+
+Order Details:
+- Order Number: 12345
+- Date: November 25, 2025
+- Total: $89.99
+
+Your order has been confirmed and will be shipped within 2-3 business days.
+You will receive a tracking number once your package ships.
+
+If you have any questions, please contact our customer service team.
+
+Thank you for shopping with us!
+
+Best regards,
+Customer Service Team
